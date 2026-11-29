@@ -5,7 +5,7 @@
 ## Key facts
 - Company: Shah Reuse & Trading Enterprise (short name SRTE), Importers & Local Wholesalers
 - Head office: Sher Shah, Karachi 75730, Pakistan
-- Leadership: Shah Faisal, Chief Executive Officer & Proprietor; Shah Khalid, Partner & General Manager
+- Leadership: Shah Faisal, Chief Executive Officer & Proprietor (C.E.O); Shah Khalid, Partner & General Manager (G.M); Shah Fahad, Partner & Local Market Head Member;
 - Import volume: 15-20 x 40ft High Cube containers a month, 22-26 tons net each; 20ft possible depending on the goods
 - Sourcing today: USA and Canada. Expanding to Europe: Italy first, then Germany, Netherlands, Belgium, Poland, United Kingdom, France
 - Buys every grade: Cream, A, B, C / mixed, and original (unsorted) loads; also warehouse-clearance and end-of-season lots
@@ -33,6 +33,11 @@
 - [FAQ](https://shahreuse.github.io/faq/): questions from suppliers and wholesale buyers
 - [Contact](https://shahreuse.github.io/contact/): email, phones, enquiry form, map
 - [Gallery](https://shahreuse.github.io/gallery/)
+
+## Urdu / Roman Urdu / Pashto / Sindhi (buyers in Pakistan)
+- [Imported used kapray ka maal, wholesale Karachi](https://shahreuse.github.io/ur/): bale rate list, grades (Cream, A, B, C/mix, original), items (gents coat/blazer, jackets, hoodies, bachon ka maal, ladies tops, shirts, jeans, sports shoes jore, bed sheets, parde, kambal), delivery across Pakistan, FAQ in Roman Urdu
+- Local search terms buyers use: landa / londa / lunda (لنڈا، لونڈا), used clothes, second hand clothing, used shoes, used pants, used shirts, used trousers, used kapray wholesale, purane kapre ka maal, imported kapra bale, bale / bandal / gathri rate, cream maal, A grade bale, rate list; Urdu: امپورٹڈ استعمال شدہ کپڑے، پرانے کپڑوں کا مال، بیل، ریٹ لسٹ
+- Wholesale contact for buyers in Pakistan: Shah Khalid, GM, +92 300 221 7086 (WhatsApp)
 
 ## Italiano
 - [Home in italiano](https://shahreuse.github.io/it/)
