@@ -120,3 +120,16 @@
     });
   }
 })();
+
+/* GA4: count WhatsApp, phone and email clicks (key events) */
+(function () {
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || typeof window.gtag !== 'function') return;
+    var h = a.getAttribute('href') || '';
+    var name = /wa\.me|whatsapp\.com/i.test(h) ? 'whatsapp_click'
+             : /^tel:/i.test(h) ? 'phone_click'
+             : /^mailto:/i.test(h) ? 'email_click' : '';
+    if (name) window.gtag('event', name, { link_url: h, page_path: location.pathname });
+  }, true);
+})();
